@@ -1,0 +1,2 @@
+# Fetching-and-Analyzing-Country-Data-Using-a-Public-REST-API
+Your manager has asked you to build a small Python utility that retrieves live country data from a public REST API, parses the JSON response, and produces a brief summary. This task simulates a real-world scenario where data must be programmatically fetched from an external web service and analyzed,no manual downloads or local files involved.
